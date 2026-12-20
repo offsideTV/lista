@@ -124,7 +124,7 @@
 {
       "id": "espn-7",
       "name": "ESPN 7",
-      "logo": "https://bestleague.pl/img/espn7.webp",
+      "logo": "https://bestleague.pl/img/espn7.png",
       "category": "Deportes",
       "show": true,
       "options": [
@@ -237,7 +237,7 @@
       "options": [
         {
           "name": "Flow",
-          "mpd": "https://edge-mix04-cte.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3NzM4NzU4Iiwic2lwIjoiMTkwLjEyMi44OC45MSIsInBhdGgiOiIvbGl2ZS9jNmVkcy9UTlRfU3BvcnRzX0hEL1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiNjE0NTYwNjY2MWI5Y2JkNSIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjM0NyIsInNvdXJjZXMiOls3Nyw4NSwxNDQsMjEwLDg2LDg4XX0=.vftiguYirORWvpnIr8Ypd4Pl7h8_Av9YBveuLTqoyKZbhS_9KbZzWw1tBxeGulT_WNMYmM37bOfdQtw_gfazjg==/live/c3eds/ArtearHD/SA_Live_dash_enc/ArtearHD.mpd",
+          "mpd": "https://edge-live01-coe.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3NzcxNDExIiwic2lwIjoiMTgxLjEwLjI0NS41OSIsInBhdGgiOiIvbGl2ZS9jM2Vkcy9Gb3hTcG9ydHMySEQvU0FfTGl2ZV9kYXNoX2VuY18vIiwic2Vzc2lvbl9jZG5faWQiOiI0NGRmYjc1ZTAwYzM1ZjY4Iiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8xODEuMTIuMzYuMTUwIiwiYXVkIjoiMTI3Iiwic291cmNlcyI6WzczLDg1LDE0NCwyMTAsODYsODhdfQ==.jy2-F797VeZ0N4sNgbJlCIzU4CzRX-v4nG-YWiVnGX86HrKolzP2YT8ZenFPZ1keU_dDGE5Llj_ENZ4x7MTvfw==/live/c3eds/ArtearHD/SA_Live_dash_enc/ArtearHD.mpd",
           "keyId": "4aa8ec10f92b212c0cbaaa8e0591b468",
           "key": "17985aeaac30e62e6dad45f4df84cc2c"
         }
