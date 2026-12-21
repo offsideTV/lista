@@ -15,21 +15,25 @@
         }
       ]
     },
+   {
+  "id": "espn-premium",
+  "name": "ESPN Premium",
+  "logo": "https://bestleague.pl/img/espnpr.webp",
+  "category": "Deportes",
+  "show": true,
+  "options": [
     {
-      "id": "espn-premium",
-      "name": "ESPN Premium",
-      "logo": "https://bestleague.pl/img/espnpr.webp",
-      "category": "Deportes",
-      "show": true,
-      "options": [
-        {
-          "name": "Flow",
-          "mpd": "https://edge-mix01-res.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3ODg5NjM4Iiwic2lwIjoiMTkwLjEyMi44OC45MSIsInBhdGgiOiIvbGl2ZS9jN2Vkcy9Gb3hfU3BvcnRzX1ByZW1pdW5fSEQvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6ImQzMTVmMzc4MzRkZDE4NmIiLCJzZXNzaW9uX2lkIjoiYzIxOGE4MmExNmUyNGRlMDAwYTE1MjRkNWM4NjA4NmItMTc5NzcxNjgzNy02ODgiLCJjbGllbnRfaWQiOiJmbG93Ojk5OTkwMDAwNjQ2NjIxMi0tZmxvdzo5OTk5MDAwMDY0NjYyMTI6UDpTOXZFZS1RM1RTeWxNMUNrdjdmSUtBIiwiZGV2aWNlX2lkIjoiYzIxOGE4MmExNmUyNGRlMDAwYTE1MjRkNWM4NjA4NmIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjI1OSIsInNvdXJjZXMiOls3Nyw4NSwxNDQsMjEwLDg2LDg4XX0=.FCNNREPxzPD6nmBD0w1JipcNiwqWkHnxnlV3Q3y3-tiEyeg8bo9zqW9bg3FyjkzyWged09BPbc1_SB0XSMTt-Q==/live/c7eds/Fox_Sports_Premiun_HD/SA_Live_dash_enc/Fox_Sports_Premiun_HD.mpd",
-          "keyId": "c502892e037a9f34827147b2b24e42cf",
-          "key": "2531bd34bec6c0e8fa4e07aedb261ade"
-        }
-      ]
+      "name": "Flow",
+      "mpd": "https://edge-mix01-res.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3ODg5NjM4Iiwic2lwIjoiMTkwLjEyMi44OC45MSIsInBhdGgiOiIvbGl2ZS9jN2Vkcy9Gb3hfU3BvcnRzX1ByZW1pdW5fSEQvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6ImQzMTVmMzc4MzRkZDE4NmIiLCJzZXNzaW9uX2lkIjoiYzIxOGE4MmExNmUyNGRlMDAwYTE1MjRkNWM4NjA4NmItMTc5NzcxNjgzNy02ODgiLCJjbGllbnRfaWQiOiJmbG93Ojk5OTkwMDAwNjQ2NjIxMi0tZmxvdzo5OTk5MDAwMDY0NjYyMTI6UDpTOXZFZS1RM1RTeWxNMUNrdjdmSUtBIiwiZGV2aWNlX2lkIjoiYzIxOGE4MmExNmUyNGRlMDAwYTE1MjRkNWM4NjA4NmIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjI1OSIsInNvdXJjZXMiOls3Nyw4NSwxNDQsMjEwLDg2LDg4XX0=.FCNNREPxzPD6nmBD0w1JipcNiwqWkHnxnlV3Q3y3-tiEyeg8bo9zqW9bg3FyjkzyWged09BPbc1_SB0XSMTt-Q==/live/c7eds/Fox_Sports_Premiun_HD/SA_Live_dash_enc/Fox_Sports_Premiun_HD.mpd",
+      "keyId": "c502892e037a9f34827147b2b24e42cf",
+      "key": "2531bd34bec6c0e8fa4e07aedb261ade"
     },
+    {
+      "name": "Reproductor 2",
+      "iframe": "http://192.168.248.5/?tvwatch#local-evento2"
+    }
+  ]
+},
      {
       "id": "espn-1",
       "name": "ESPN",
