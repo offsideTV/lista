@@ -2009,6 +2009,29 @@
         }
       ]
     },
+
+        {
+      "name": "Probando Offside",
+      "logo": "https://offsidetv.netlify.app/logotvoriginal-.png",
+      "category": "test",
+      "show": true,
+      "streamUrl": null,
+      "streamType": "hls",
+      "headers": null,
+      "drmKeyId": null,
+      "drmKey": null,
+      "sources": [],
+      "options": [
+        {
+          "name": "Reproductor 1",
+          "iframe": "http://192.168.248.5/Live/eca4c3f366abba58835d83e9b48ee38f/local-espn_720.m3u8",
+          "streamType": "hls",
+          "headers": null,
+          "drmKeyId": null,
+          "drmKey": null
+        }
+      ]
+    },
     {
       "name": "Claro Sports",
       "logo": "https://play-lh.googleusercontent.com/DOWFo0eUL9CjEmWChmXMAKwtBil_-69zKOFBLJuQIPmc0QjyrkfCVwiB2e5G1iMV92SDFDNSfuGLcX4AB0z-Rg",
