@@ -2,11 +2,10 @@
   "banners": [
     {
       "show": true,
-      "title": "SPORTIA",
+      "title": "QATAR 2022",
       "subtitle": "Miralo por TyC Sports",
       "badge": "En vivo",
-      "image": "https://media.tycsports.com/files/2026/07/21/972451/sportia_1440x810.webp",
-      "channel": "TyC Sports",
+      "image": https://resizer.iproimg.com/unsafe/640x/filters:format(webp):quality(75):max_bytes(102400)/https://assets.iproup.com/assets/jpg/2022/12/32401_landscape.jpg",
       "option": 0,
       "button": "Ver ahora",
       "position": "center top"
