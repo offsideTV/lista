@@ -148,6 +148,26 @@
         }
       ]
     },
+
+    {
+      "id": "espn-1uy",
+      "name": "ESPN Uruguay",
+      "logo": "https://bestleague.pl/img/espn.webp",
+      "category": "Deportes",
+      "show": true,
+      "options": [
+        {
+          "name": "Flow",
+          "mpd": "https://edge-live01-cte.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk4NTE0MTc2Iiwic2lwIjoiMTkwLjEyMi44OC45MSIsInBhdGgiOiIvY2gvbGl2ZS9jNGVkcy9FU1BOX1VZL1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiYzk4YWYwNzU1NTYyNmUzNSIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIyNTgiLCJzb3VyY2VzIjpbNzcsODhdfQ==.oeZUDtn94G6Bqo5NU5sCFwWTzxF6OGr8TU6q6nnvCY6BLUfRDKc-9ZZf1YMd_m9JSgpqdk_OctSRc97iEMILWw==/live/c4eds/ESPN_UY/SA_Live_dash_enc/ESPN_UY.mpd",
+          "keyId": "e95fe84b9f73e6655fde711d5c896056",
+          "key": "267a0e514deb984803bec43cc607c4cb"
+        },
+         {
+      "name": "Reproductor 2",
+      "iframe": "http://192.168.248.5/Live/eca4c3f366abba58835d83e9b48ee38f/local-espn_720.m3u8"
+    }
+      ]
+    },
 {
       "id": "d-sports",
       "name": "Dsports",
