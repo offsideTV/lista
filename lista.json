@@ -12,33 +12,41 @@
           "mpd": "https://edge-mix02-res.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3OTAzNjQ3Iiwic2lwIjoiMTkwLjEyMi44OC45MSIsInBhdGgiOiIvbGl2ZS9jNmVkcy9UTlRfU3BvcnRzX0hEL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI0NDA5ZTQ4MmM0YmMyMmRkIiwic2Vzc2lvbl9pZCI6ImMyMThhODJhMTZlMjRkZTAwMGExNTI0ZDVjODYwODZiLTE3OTc3MzA4NDYtODMzIiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDY0NjYyMTItLWZsb3c6OTk5OTAwMDA2NDY2MjEyOlA6Uzl2RWUtUTNUU3lsTTFDa3Y3ZklLQSIsImRldmljZV9pZCI6ImMyMThhODJhMTZlMjRkZTAwMGExNTI0ZDVjODYwODZiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzE4MS4xMi4zNi4xNTAiLCJhdWQiOiIxMDciLCJzb3VyY2VzIjpbNzcsODUsMTQ0LDIxMCw4Niw4OF19.tfehO9O3OkSmH6wkdpc3ySG683VDEd3LZAVR0lSVvJwWw0g_tBtsvPxcZAg_othl4YCpnWZzy9j8_lSwdHPhHQ==/live/c6eds/TNT_Sports_HD/SA_Live_dash_enc/TNT_Sports_HD.mpd",
           "keyId": "9fb56301bc7687baf0b1a61def9a007a",
           "key": "947d2294ba67256827e8e97f267e71e0"
+        },
+        {
+          "name": "Opción 2",
+          "iframe": "https://offsidetv.netlify.app/player.html?id=TNT_Sports_HD"
+        },
+        {
+          "name": "Opción 3",
+          "iframe": "https://offsidetv.netlify.app/premiumcanales.html?id=TNT_SPORTS"
         }
       ]
     },
-   {
-  "id": "espn-premium",
-  "name": "ESPN Premium",
-  "logo": "https://bestleague.pl/img/espnpr.webp",
-  "category": "Deportes",
-  "show": true,
-  "options": [
     {
-      "name": "Flow",
-      "mpd": "https://edge-mix01-res.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3ODg5NjM4Iiwic2lwIjoiMTkwLjEyMi44OC45MSIsInBhdGgiOiIvbGl2ZS9jN2Vkcy9Gb3hfU3BvcnRzX1ByZW1pdW5fSEQvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6ImQzMTVmMzc4MzRkZDE4NmIiLCJzZXNzaW9uX2lkIjoiYzIxOGE4MmExNmUyNGRlMDAwYTE1MjRkNWM4NjA4NmItMTc5NzcxNjgzNy02ODgiLCJjbGllbnRfaWQiOiJmbG93Ojk5OTkwMDAwNjQ2NjIxMi0tZmxvdzo5OTk5MDAwMDY0NjYyMTI6UDpTOXZFZS1RM1RTeWxNMUNrdjdmSUtBIiwiZGV2aWNlX2lkIjoiYzIxOGE4MmExNmUyNGRlMDAwYTE1MjRkNWM4NjA4NmIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjI1OSIsInNvdXJjZXMiOls3Nyw4NSwxNDQsMjEwLDg2LDg4XX0=.FCNNREPxzPD6nmBD0w1JipcNiwqWkHnxnlV3Q3y3-tiEyeg8bo9zqW9bg3FyjkzyWged09BPbc1_SB0XSMTt-Q==/live/c7eds/Fox_Sports_Premiun_HD/SA_Live_dash_enc/Fox_Sports_Premiun_HD.mpd",
-      "keyId": "c502892e037a9f34827147b2b24e42cf",
-      "key": "2531bd34bec6c0e8fa4e07aedb261ade"
+      "id": "espn-premium",
+      "name": "ESPN Premium",
+      "logo": "https://bestleague.pl/img/espnpr.webp",
+      "category": "Deportes",
+      "show": true,
+      "options": [
+        {
+          "name": "Flow",
+          "mpd": "https://edge-mix01-res.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3ODg5NjM4Iiwic2lwIjoiMTkwLjEyMi44OC45MSIsInBhdGgiOiIvbGl2ZS9jN2Vkcy9Gb3hfU3BvcnRzX1ByZW1pdW5fSEQvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6ImQzMTVmMzc4MzRkZDE4NmIiLCJzZXNzaW9uX2lkIjoiYzIxOGE4MmExNmUyNGRlMDAwYTE1MjRkNWM4NjA4NmItMTc5NzcxNjgzNy02ODgiLCJjbGllbnRfaWQiOiJmbG93Ojk5OTkwMDAwNjQ2NjIxMi0tZmxvdzo5OTk5MDAwMDY0NjYyMTI6UDpTOXZFZS1RM1RTeWxNMUNrdjdmSUtBIiwiZGV2aWNlX2lkIjoiYzIxOGE4MmExNmUyNGRlMDAwYTE1MjRkNWM4NjA4NmIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjI1OSIsInNvdXJjZXMiOls3Nyw4NSwxNDQsMjEwLDg2LDg4XX0=.FCNNREPxzPD6nmBD0w1JipcNiwqWkHnxnlV3Q3y3-tiEyeg8bo9zqW9bg3FyjkzyWged09BPbc1_SB0XSMTt-Q==/live/c7eds/Fox_Sports_Premiun_HD/SA_Live_dash_enc/Fox_Sports_Premiun_HD.mpd",
+          "keyId": "c502892e037a9f34827147b2b24e42cf",
+          "key": "2531bd34bec6c0e8fa4e07aedb261ade"
+        },
+        {
+          "name": "Opción 2",
+          "iframe": "https://offsidetv.netlify.app/player.html?id=ESPN_Premium_HD"
+        },
+        {
+          "name": "Opción 3",
+          "iframe": "https://offsidetv.netlify.app/premiumcanales.html?id=ESPNPREMIUM"
+        }
+      ]
     },
     {
-      "name": "Reproductor 2",
-      "iframe": "https://offsidetv.netlify.app/player.html?id=ESPN_Premium_HD"
-    },
-    {
-      "name": "Reproductor 3",
-      "iframe": "https://offsidetv.netlify.app/premiumcanales.html?id=ESPNPREMIUM"
-    }
-  ]
-},
-     {
       "id": "espn-1",
       "name": "ESPN",
       "logo": "https://bestleague.pl/img/espn.webp",
@@ -51,13 +59,17 @@
           "keyId": "d079ffa3757e8335611fc48be6ba47ff",
           "key": "05059d1cb21b6708a55e9c26fb38e2f3"
         },
-         {
-      "name": "Reproductor 2",
-      "iframe": "http://192.168.248.5/Live/eca4c3f366abba58835d83e9b48ee38f/local-espn_720.m3u8"
-    }
+        {
+          "name": "Opción 2",
+          "iframe": "https://offsidetv.netlify.app/player.html?id=ESPN_HD"
+        },
+        {
+          "name": "Opción 3",
+          "iframe": "https://offsidetv.netlify.app/premiumcanales.html?id=ESPN"
+        }
       ]
     },
-  {
+    {
       "id": "espn-2",
       "name": "ESPN 2",
       "logo": "https://bestleague.pl/img/espn2.webp",
@@ -69,10 +81,18 @@
           "mpd": "https://edge-mix04-cte.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjQ1NjE3Iiwic2lwIjoiMTkwLjEzNy4yMzQuNDUiLCJwYXRoIjoiL2xpdmUvYzRlZHMvRVNQTjJfVVkvU0FfTGl2ZV9kYXNoX2NlbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI5ZDRmODY0MGE5MjQwNTdkIiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8xODEuMTIuMzYuMTUwIiwiYXVkIjoiMzQ3Iiwic291cmNlcyI6Wzc3LDg1LDE0NCwyMTAsODYsODhdfQ==.7DFn_5t8sJIppBKipKRHIxmbQXOpsprq9d1CSJ1fR4JjwoK6fXSzGKiZBrDccyALk7BGxoHfnZZqelR58wb0wg==/live/c6eds/ESPN2_Arg/SA_Live_dash_enc/ESPN2_Arg.mpd",
           "keyId": "e6eab53cf8ea962b999c59c298596a65",
           "key": "10c103ae76f99620d66fa75f2c03302a"
+        },
+        {
+          "name": "Opción 2",
+          "iframe": "https://offsidetv.netlify.app/player.html?id=ESPN_2_HD"
+        },
+        {
+          "name": "Opción 3",
+          "iframe": "https://offsidetv.netlify.app/premiumcanales.html?id=ESPN2"
         }
       ]
     },
-{
+    {
       "id": "espn-3",
       "name": "ESPN 3",
       "logo": "https://bestleague.pl/img/espn3.webp",
@@ -84,10 +104,18 @@
           "mpd": "https://edge-mix04-cte.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjQ1NjE3Iiwic2lwIjoiMTkwLjEzNy4yMzQuNDUiLCJwYXRoIjoiL2xpdmUvYzRlZHMvRVNQTjJfVVkvU0FfTGl2ZV9kYXNoX2NlbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI5ZDRmODY0MGE5MjQwNTdkIiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8xODEuMTIuMzYuMTUwIiwiYXVkIjoiMzQ3Iiwic291cmNlcyI6Wzc3LDg1LDE0NCwyMTAsODYsODhdfQ==.7DFn_5t8sJIppBKipKRHIxmbQXOpsprq9d1CSJ1fR4JjwoK6fXSzGKiZBrDccyALk7BGxoHfnZZqelR58wb0wg==/live/c3eds/ESPN3/SA_Live_dash_enc/ESPN3.mpd",
           "keyId": "deeed0f44c6b45e064f4d5064486e821",
           "key": "bf89ceeb93564ddc603ba6afd8c9266a"
+        },
+        {
+          "name": "Opción 2",
+          "iframe": "https://offsidetv.netlify.app/player.html?id=ESPN_3_HD"
+        },
+        {
+          "name": "Opción 3",
+          "iframe": "https://offsidetv.netlify.app/premiumcanales.html?id=ESPN3"
         }
       ]
     },
-{
+    {
       "id": "espn-4",
       "name": "ESPN 4",
       "logo": "https://bestleague.pl/img/espn4.webp",
@@ -99,10 +127,18 @@
           "mpd": "https://edge-mix04-cte.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjQ1NjE3Iiwic2lwIjoiMTkwLjEzNy4yMzQuNDUiLCJwYXRoIjoiL2xpdmUvYzRlZHMvRVNQTjJfVVkvU0FfTGl2ZV9kYXNoX2NlbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI5ZDRmODY0MGE5MjQwNTdkIiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8xODEuMTIuMzYuMTUwIiwiYXVkIjoiMzQ3Iiwic291cmNlcyI6Wzc3LDg1LDE0NCwyMTAsODYsODhdfQ==.7DFn_5t8sJIppBKipKRHIxmbQXOpsprq9d1CSJ1fR4JjwoK6fXSzGKiZBrDccyALk7BGxoHfnZZqelR58wb0wg==/live/c3eds/ESPNHD/SA_Live_dash_enc/ESPNHD.mpd",
           "keyId": "d02981e6faeacef49c90fdb053ab641d",
           "key": "645e13624e933841b1ea35cda1b55bd1"
+        },
+        {
+          "name": "Opción 2",
+          "iframe": "https://offsidetv.netlify.app/player.html?id=ESPN_4_HD"
+        },
+        {
+          "name": "Opción 3",
+          "iframe": "https://offsidetv.netlify.app/premiumcanales.html?id=ESPN4"
         }
       ]
     },
-{
+    {
       "id": "espn-5",
       "name": "ESPN 5",
       "logo": "https://bestleague.pl/img/espn5.webp",
@@ -117,7 +153,7 @@
         }
       ]
     },
-{
+    {
       "id": "espn-6",
       "name": "ESPN 6",
       "logo": "https://bestleague.pl/img/espn6.webp",
@@ -132,8 +168,7 @@
         }
       ]
     },
-
-{
+    {
       "id": "espn-7",
       "name": "ESPN 7",
       "logo": "https://bestleague.pl/img/espn7.png",
@@ -148,7 +183,6 @@
         }
       ]
     },
-
     {
       "id": "espn-1uy",
       "name": "ESPN Uruguay",
@@ -161,17 +195,45 @@
           "mpd": "https://edge-live01-cte.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk4NTE0MTc2Iiwic2lwIjoiMTkwLjEyMi44OC45MSIsInBhdGgiOiIvY2gvbGl2ZS9jNGVkcy9FU1BOX1VZL1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiYzk4YWYwNzU1NTYyNmUzNSIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIyNTgiLCJzb3VyY2VzIjpbNzcsODhdfQ==.oeZUDtn94G6Bqo5NU5sCFwWTzxF6OGr8TU6q6nnvCY6BLUfRDKc-9ZZf1YMd_m9JSgpqdk_OctSRc97iEMILWw==/live/c4eds/ESPN_UY/SA_Live_dash_enc/ESPN_UY.mpd",
           "keyId": "e95fe84b9f73e6655fde711d5c896056",
           "key": "267a0e514deb984803bec43cc607c4cb"
-        },
-         {
-      "name": "Reproductor 2",
-      "iframe": "http://192.168.248.5/Live/eca4c3f366abba58835d83e9b48ee38f/local-espn_720.m3u8"
-    }
+        }
       ]
     },
-{
+    {
+      "id": "espn-2-uruguay",
+      "name": "ESPN 2 Uruguay",
+      "logo": "https://bestleague.pl/img/espn2.webp",
+      "category": "Deportes",
+      "show": true,
+      "options": [
+        {
+          "name": "Flow",
+          "iframe": "",
+          "keyId": "3f2e12c72e1a011be0569fbd9ca486ab",
+          "key": "1273deabb3c043560fe264dd2b1690f1",
+          "mpd": "https://edge-live01-cte.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk4NTE5NjM4Iiwic2lwIjoiMTkwLjEyMi44OC45MSIsInBhdGgiOiIvY2gvbGl2ZS9jNGVkcy9FU1BOMl9VWS9TQV9MaXZlX2Rhc2hfY2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjgwZDU2MzMzMTI0NzllZjMiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzE4MS4xMi4zNi4xNTAiLCJhdWQiOiIyNTgiLCJzb3VyY2VzIjpbNzcsODhdfQ==.3rxWQdEi_meOtSWqQ8c3ou35lZ-dxbyykhwwnf8lty2IAihrY4flr7Nk55ul0u2f5YR_RfKhROTM3qk9j6kagw==/live/c4eds/ESPN2_UY/SA_Live_dash_enc/ESPN2_UY.mpd"
+        }
+      ]
+    },
+    {
+      "id": "espn-2-uruguay-2",
+      "name": "ESPN 3 Uruguay",
+      "logo": "https://bestleague.pl/img/espn3.webp",
+      "category": "Deportes",
+      "show": true,
+      "options": [
+        {
+          "name": "Flow",
+          "iframe": "",
+          "keyId": "3b302c8ed3781696208bc346d9397554",
+          "key": "ee35be47515d781f56b72b78c7e9c7b5",
+          "mpd": "https://edge-mix04-cte.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk4NTE5NzU3Iiwic2lwIjoiMTkwLjEyMi44OC45MSIsInBhdGgiOiIvY2gvbGl2ZS9jN2Vkcy9FU1BOM19VeS1QeS9TQV9MaXZlX2Rhc2hfY2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6ImM4ZDY4N2YzZDczMTdlMDciLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzQ3Iiwic291cmNlcyI6Wzc3LDg4XX0=.CH1aWUyr5s4GmVrR9Gy_nVyUnjOEdQnE9YnFKkdBjNnApNF7ZmaIz5lorv6WKdCuiZGbb11-zGMBfnpWE8xN6Q==/live/c7eds/ESPN3_Uy-Py/SA_Live_dash_enc/ESPN3_Uy-Py.mpd"
+        }
+      ]
+    },
+    {
       "id": "d-sports",
       "name": "Dsports",
-        "logo": "https://bestleague.pl/img/dsports.webp",
+      "logo": "https://bestleague.pl/img/dsports.webp",
       "category": "Deportes",
       "show": true,
       "options": [
@@ -180,13 +242,17 @@
           "mpd": "https://edge-mix04-cte.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjQ1NjE3Iiwic2lwIjoiMTkwLjEzNy4yMzQuNDUiLCJwYXRoIjoiL2xpdmUvYzRlZHMvRVNQTjJfVVkvU0FfTGl2ZV9kYXNoX2NlbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI5ZDRmODY0MGE5MjQwNTdkIiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8xODEuMTIuMzYuMTUwIiwiYXVkIjoiMzQ3Iiwic291cmNlcyI6Wzc3LDg1LDE0NCwyMTAsODYsODhdfQ==.7DFn_5t8sJIppBKipKRHIxmbQXOpsprq9d1CSJ1fR4JjwoK6fXSzGKiZBrDccyALk7BGxoHfnZZqelR58wb0wg==/live/c3eds/DSports_1/SA_Live_dash_enc/DSports_1.mpd",
           "keyId": "86d19904429f78baf98cf1fd481c430e",
           "key": "5229197732a9a3e109264b272bd782f2"
+        },
+        {
+          "name": "Opción 2",
+          "iframe": "https://offsidetv.netlify.app/premiumcanales.html?id=DSPORT"
         }
       ]
     },
-{
+    {
       "id": "d-sports-2",
       "name": "Dsports 2",
-        "logo": "https://bestleague.pl/img/dsports2.webp",
+      "logo": "https://bestleague.pl/img/dsports2.webp",
       "category": "Deportes",
       "show": true,
       "options": [
@@ -195,13 +261,17 @@
           "mpd": "https://edge-mix03-cte.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjQ2NTgyIiwic2lwIjoiMTkwLjEzNy4yMzQuNDUiLCJwYXRoIjoiL2xpdmUvYzNlZHMvRFNwb3J0c18yL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiJkMmVkYTM5OTM0ZDEyYTE0Iiwic2Vzc2lvbl9pZCI6ImMyMThhODJhMTZlMjRkZTAwMGExNTI0ZDVjODYwODZiLTE3OTM0NzM3ODItNzA2IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDY0NjYyMTItLWZsb3c6OTk5OTAwMDA2NDY2MjEyOlA6Uzl2RWUtUTNUU3lsTTFDa3Y3ZklLQSIsImRldmljZV9pZCI6ImMyMThhODJhMTZlMjRkZTAwMGExNTI0ZDVjODYwODZiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzI4Iiwic291cmNlcyI6Wzc3LDg1LDE0NCwyMTAsODYsODhdfQ==.L6tCRsXkt97i1d1p0WTN-54w8jCUEYl7lhzPoXQ_zOUOTcoZEQ5SB6njVKq6VQRfdAZ_Y79lJ-vxIbFoo184oA==/live/c3eds/DSports_2/SA_Live_dash_enc/DSports_2.mpd",
           "keyId": "0dd493fa74640442abd75139b67307d6",
           "key": "31cf4295392d939a97f3b60ebf1ceb44"
+        },
+        {
+          "name": "Opción 2",
+          "iframe": "https://offsidetv.netlify.app/premiumcanales.html?id=DSPORT2"
         }
       ]
     },
-{
+    {
       "id": "tyc-sports",
       "name": "TyC Sports",
-        "logo": "https://bestleague.pl/img/tyc.webp",
+      "logo": "https://bestleague.pl/img/tyc.webp",
       "category": "Deportes",
       "show": true,
       "options": [
@@ -210,13 +280,21 @@
           "mpd": "https://edge-live23-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk0NzE1MTM3Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA4IiwicGF0aCI6Ii9saXZlL2M3ZWRzL1R5Q1Nwb3J0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiIwYzU3YjdjNWJmMDQ3NDkxIiwic2Vzc2lvbl9pZCI6ImMyMThhODJhMTZlMjRkZTAwMGExNTI0ZDVjODYwODZiLTE3OTQ1NDIzMzctNjY5IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDY0NjYyMTItLWZsb3c6OTk5OTAwMDA2NDY2MjEyOlA6Uzl2RWUtUTNUU3lsTTFDa3Y3ZklLQSIsImRldmljZV9pZCI6ImMyMThhODJhMTZlMjRkZTAwMGExNTI0ZDVjODYwODZiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTE2IiwiYXVkIjoiMzUzIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.6Xl1b9y5cT5tZrAZf4PcMVkqthKU9YY8CR36bPHwQdPSh4Wh_gdp68gYRXeg2kG8Q_tkZqyt5umdUbeFgzBDZA==/live/c7eds/TyCSport/SA_Live_dash_enc/TyCSport.mpd",
           "keyId": "0b1e6825350fa1bc0032f8f36287e006",
           "key": "11fc540a4539d18f91cd403a5ed42284"
+        },
+        {
+          "name": "Opción 2",
+          "iframe": "https://offsidetv.netlify.app/player.html?id=TyC_Sports_HD"
+        },
+        {
+          "name": "Opción 3",
+          "iframe": "https://offsidetv.netlify.app/premiumcanales.html?id=TYC"
         }
       ]
     },
-{
+    {
       "id": "fox-sports",
       "name": "Fox Sports",
-        "logo": "https://bestleague.pl/img/foxnew.png",
+      "logo": "https://bestleague.pl/img/foxnew.png",
       "category": "Deportes",
       "show": true,
       "options": [
@@ -225,14 +303,21 @@
           "mpd": "https://edge-mix04-cte.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjQ1NjE3Iiwic2lwIjoiMTkwLjEzNy4yMzQuNDUiLCJwYXRoIjoiL2xpdmUvYzRlZHMvRVNQTjJfVVkvU0FfTGl2ZV9kYXNoX2NlbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI5ZDRmODY0MGE5MjQwNTdkIiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8xODEuMTIuMzYuMTUwIiwiYXVkIjoiMzQ3Iiwic291cmNlcyI6Wzc3LDg1LDE0NCwyMTAsODYsODhdfQ==.7DFn_5t8sJIppBKipKRHIxmbQXOpsprq9d1CSJ1fR4JjwoK6fXSzGKiZBrDccyALk7BGxoHfnZZqelR58wb0wg==/live/c3eds/FoxSports/SA_Live_dash_enc/FoxSports.mpd",
           "keyId": "37730b00a5f92084c47a8129e84559f3",
           "key": "a2e20a45a057ff4e7c0bc2ad49e6f3e5"
+        },
+        {
+          "name": "Opción 2",
+          "iframe": "https://offsidetv.netlify.app/player.html?id=Fox_Sports_HD"
+        },
+        {
+          "name": "Opción 3",
+          "iframe": "https://offsidetv.netlify.app/premiumcanales.html?id=FOXSPORTS"
         }
       ]
     },
-
     {
       "id": "fox-sports-2",
       "name": "Fox Sports 2",
-        "logo": "https://bestleague.pl/img/foxnew2.png",
+      "logo": "https://bestleague.pl/img/foxnew2.png",
       "category": "Deportes",
       "show": true,
       "options": [
@@ -241,14 +326,21 @@
           "mpd": "https://edge-mix04-cte.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjQ1NjE3Iiwic2lwIjoiMTkwLjEzNy4yMzQuNDUiLCJwYXRoIjoiL2xpdmUvYzRlZHMvRVNQTjJfVVkvU0FfTGl2ZV9kYXNoX2NlbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI5ZDRmODY0MGE5MjQwNTdkIiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8xODEuMTIuMzYuMTUwIiwiYXVkIjoiMzQ3Iiwic291cmNlcyI6Wzc3LDg1LDE0NCwyMTAsODYsODhdfQ==.7DFn_5t8sJIppBKipKRHIxmbQXOpsprq9d1CSJ1fR4JjwoK6fXSzGKiZBrDccyALk7BGxoHfnZZqelR58wb0wg==/live/c3eds/FoxSports2HD/SA_Live_dash_enc/FoxSports2HD.mpd",
           "keyId": "1b0ab680ef94a1842185fa78a830cbd7",
           "key": "23129ab5572aeda7607c920655c0dbea"
+        },
+        {
+          "name": "Opción 2",
+          "iframe": "https://offsidetv.netlify.app/player.html?id=Fox_Sports_2_HD"
+        },
+        {
+          "name": "Opción 3",
+          "iframe": "https://offsidetv.netlify.app/premiumcanales.html?id=FOXSPORTS2"
         }
       ]
     },
-   
-      {
+    {
       "id": "fox-sports-3",
       "name": "Fox Sports 3",
-        "logo": "https://bestleague.pl/img/foxnew3.png",
+      "logo": "https://bestleague.pl/img/foxnew3.png",
       "category": "Deportes",
       "show": true,
       "options": [
@@ -257,10 +349,18 @@
           "mpd": "https://edge-mix04-cte.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjQ1NjE3Iiwic2lwIjoiMTkwLjEzNy4yMzQuNDUiLCJwYXRoIjoiL2xpdmUvYzRlZHMvRVNQTjJfVVkvU0FfTGl2ZV9kYXNoX2NlbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI5ZDRmODY0MGE5MjQwNTdkIiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8xODEuMTIuMzYuMTUwIiwiYXVkIjoiMzQ3Iiwic291cmNlcyI6Wzc3LDg1LDE0NCwyMTAsODYsODhdfQ==.7DFn_5t8sJIppBKipKRHIxmbQXOpsprq9d1CSJ1fR4JjwoK6fXSzGKiZBrDccyALk7BGxoHfnZZqelR58wb0wg==/live/c3eds/FoxSports3HD/SA_Live_dash_enc/FoxSports3HD.mpd",
           "keyId": "4629bd0ae30c0e72af111fb948fada1c",
           "key": "7864154c679e769e7f164ba083c8fad3"
+        },
+        {
+          "name": "Opción 2",
+          "iframe": "https://offsidetv.netlify.app/player.html?id=Fox_Sports_3_HD"
+        },
+        {
+          "name": "Opción 3",
+          "iframe": "https://offsidetv.netlify.app/premiumcanales.html?id=FOXSPORTS3"
         }
       ]
     },
-{
+    {
       "id": "el-trece",
       "name": "El Trece",
       "logo": "https://bestleague.pl/img/eltrece.webp",
@@ -272,10 +372,14 @@
           "mpd": "https://edge-live01-coe.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3NzcxNDExIiwic2lwIjoiMTgxLjEwLjI0NS41OSIsInBhdGgiOiIvbGl2ZS9jM2Vkcy9Gb3hTcG9ydHMySEQvU0FfTGl2ZV9kYXNoX2VuY18vIiwic2Vzc2lvbl9jZG5faWQiOiI0NGRmYjc1ZTAwYzM1ZjY4Iiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8xODEuMTIuMzYuMTUwIiwiYXVkIjoiMTI3Iiwic291cmNlcyI6WzczLDg1LDE0NCwyMTAsODYsODhdfQ==.jy2-F797VeZ0N4sNgbJlCIzU4CzRX-v4nG-YWiVnGX86HrKolzP2YT8ZenFPZ1keU_dDGE5Llj_ENZ4x7MTvfw==/live/c3eds/ArtearHD/SA_Live_dash_enc/ArtearHD.mpd",
           "keyId": "4aa8ec10f92b212c0cbaaa8e0591b468",
           "key": "17985aeaac30e62e6dad45f4df84cc2c"
+        },
+        {
+          "name": "Opción 2",
+          "iframe": "http://192.168.248.5/Live/eca4c3f366abba58835d83e9b48ee38f/local-eltrece_720.m3u8"
         }
       ]
     },
-       {
+    {
       "id": "telefe",
       "name": "Telefe",
       "logo": "https://bestleague.pl/img/telefe.png",
@@ -287,13 +391,21 @@
           "mpd": "https://edge-live03-bel.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk0NjUwMzA2Iiwic2lwIjoiMTg2LjEzOC4yNTMuMTIxIiwicGF0aCI6Ii9saXZlL2M2ZWRzL05ldF9UVi9TQV9MaXZlX2Rhc2hfZW5jXy8iLCJzZXNzaW9uX2Nkbl9pZCI6ImM1MzAzNDg3ZThhZjI2YTQiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTE1IiwiYXVkIjoiMzMyIiwic291cmNlcyI6WzEwNSw4NSwxNDQsMjEwLDg2LDg4XX0=.gywr6mRByPqJtMMcO3A9WiV20VSLF_BJzXmcyZ-p-ubUAJ6IZxYsyMlgmKpPnDnNTsDGDm4FnU5ZCBuQ1OfcNw==/live/c6eds/TelefeHD/SA_Live_dash_enc/TelefeHD.mpd",
           "keyId": "69d08ad795092fc59dbdfb194424dd92",
           "key": "a73948b44e9292eede50c0c654301860"
+        },
+        {
+          "name": "Opción 2",
+          "iframe": "https://offsidetv.netlify.app/player.html?id=Telefe_HD"
+        },
+        {
+          "name": "Opción 3",
+          "iframe": "https://offsidetv.netlify.app/premiumcanales.html?id=TELEFE"
         }
       ]
     },
-     {
+    {
       "id": "tv-publica",
       "name": "TV Publica",
-       "logo": "https://bestleague.pl/img/tvpublica.webp",
+      "logo": "https://bestleague.pl/img/tvpublica.webp",
       "category": "Noticias",
       "show": true,
       "options": [
@@ -302,13 +414,21 @@
           "mpd": "https://edge-mix01-cte.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjQ0ODY5Iiwic2lwIjoiMTkwLjEzNy4yMzQuNDUiLCJwYXRoIjoiL2xpdmUvYzZlZHMvQ2FuYWw3L1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiNzNkMTE2NmUyZjBmODIxNiIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIyMDEiLCJzb3VyY2VzIjpbNzcsODUsMTQ0LDIxMCw4Niw4OF19.v2gSNftbnbzTgj-W3KGRqVVFhCAEv_t3w5bl9xqC0i3leygijrGIbwHNqUAqd5aT7LAGYW-LifOSEoO100LoOQ==/live/c6eds/Canal7/SA_Live_dash_enc/Canal7.mpd",
           "keyId": "589f5b6f4afec0b3362cd6be2ab1eb36",
           "key": "6d685f3151730ca6a4be7765a46d30a5"
+        },
+        {
+          "name": "Opción 2",
+          "iframe": "https://offsidetv.netlify.app/player.html?id=TV_Publica_HD"
+        },
+        {
+          "name": "Opción 3",
+          "iframe": "https://offsidetv.netlify.app/premiumcanales.html?id=TVPUBLICA"
         }
       ]
     },
- {
+    {
       "id": "el-nueve",
       "name": "El Nueve",
-       "logo": "https://bestleague.pl/img/nueve.webp",
+      "logo": "https://bestleague.pl/img/nueve.webp",
       "category": "Noticias",
       "show": true,
       "options": [
@@ -317,13 +437,17 @@
           "mpd": "https://edge-live01-cte.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjQ1MDU5Iiwic2lwIjoiMTkwLjEzNy4yMzQuNDUiLCJwYXRoIjoiL2xpdmUvYzNlZHMvQ2FuYWw5L1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiMzQ1ZWQyZmUwYWJmYzlmOSIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIyNTgiLCJzb3VyY2VzIjpbNzcsODUsMTQ0LDIxMCw4Niw4OF19.N3ch4RS7RgaBn2Qry0cz0LYtGpBSH86JFXU3rtWdjEvehmgTWg-P6LnVizl0xmOdJq4w5wB72SXyhIePSbHFhA==/live/c3eds/Canal9/SA_Live_dash_enc/Canal9.mpd",
           "keyId": "3ddf62bf44e68f06a6adb810199df713",
           "key": "2ace15b4ffbe70940fdf04cf97e114e7"
+        },
+        {
+          "name": "Opción 2",
+          "iframe": "https://offsidetv.netlify.app/premiumcanales.html?id=ELNUEVE"
         }
       ]
     },
-  {
+    {
       "id": "c5-n",
       "name": "C5N",
-       "logo": "https://bestleague.pl/img/c5n.webp",
+      "logo": "https://bestleague.pl/img/c5n.webp",
       "category": "Noticias",
       "show": true,
       "options": [
@@ -332,25 +456,33 @@
           "mpd": "https://edge-live01-cte.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjQ1MDU5Iiwic2lwIjoiMTkwLjEzNy4yMzQuNDUiLCJwYXRoIjoiL2xpdmUvYzNlZHMvQ2FuYWw5L1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiMzQ1ZWQyZmUwYWJmYzlmOSIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIyNTgiLCJzb3VyY2VzIjpbNzcsODUsMTQ0LDIxMCw4Niw4OF19.N3ch4RS7RgaBn2Qry0cz0LYtGpBSH86JFXU3rtWdjEvehmgTWg-P6LnVizl0xmOdJq4w5wB72SXyhIePSbHFhA==/live/c7eds/C5N/SA_Live_dash_enc/C5N.mpd",
           "keyId": "ef98ad3a4a5b9f6edae885e8bf450d3c",
           "key": "861873c6c69eb66df0afc3034a02a796"
+        },
+        {
+          "name": "Opción 2",
+          "iframe": "https://offsidetv.netlify.app/player.html?id=C5N"
+        },
+        {
+          "name": "Opción 3",
+          "iframe": "https://offsidetv.netlify.app/premiumcanales.html?id=C5N"
         }
       ]
     },
-{
+    {
       "id": "t-n",
       "name": "TN",
-       "logo": "https://bestleague.pl/img/tn.png",
+      "logo": "https://bestleague.pl/img/tn.png",
       "category": "Noticias",
       "show": true,
       "options": [
         {
           "name": "Flow",
           "mpd": "https://edge-live01-cte.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjQ1MDU5Iiwic2lwIjoiMTkwLjEzNy4yMzQuNDUiLCJwYXRoIjoiL2xpdmUvYzNlZHMvQ2FuYWw5L1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiMzQ1ZWQyZmUwYWJmYzlmOSIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIyNTgiLCJzb3VyY2VzIjpbNzcsODUsMTQ0LDIxMCw4Niw4OF19.N3ch4RS7RgaBn2Qry0cz0LYtGpBSH86JFXU3rtWdjEvehmgTWg-P6LnVizl0xmOdJq4w5wB72SXyhIePSbHFhA==/live/c7eds/C5N/SA_Live_dash_enc/C5N.mpd",
-          "keyId": "ef98ad3a4a5b9f6edae885e8bf450d3c",
-          "key": "861873c6c69eb66df0afc3034a02a796"
+          "keyId": "775d4113d76beac8231e92ed732e27d6",
+          "key": "0854a56be655bfa9055ef0e4980f4674"
         }
       ]
     },
-{
+    {
       "id": "cronica-tv",
       "name": "Cronica TV",
       "logo": "https://bestleague.pl/img/cronica.png",
@@ -365,7 +497,7 @@
         }
       ]
     },
-{
+    {
       "id": "a-24",
       "name": "A24",
       "logo": "https://bestleague.pl/img/a24.webp",
@@ -373,100 +505,98 @@
       "show": true,
       "options": [
         {
-            "name": "Flow",
-            "mpd": "https://edge-live16-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjY3MzY3Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA3IiwicGF0aCI6Ii9saXZlL2M3ZWRzL0Nyb25pY2FUVi9TQV9MaXZlX2Rhc2hfY2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6ImQwODM3MjAzMDcxNTFkMWIiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzE4MS4xMi4zNi4xNTAiLCJhdWQiOiI3NyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.ebFKl6wOWv0L3TKX89uTTj5MOoaZCnn4XWyIqMqyyetzIRkbcHxOgSQNU8-ct4tFwZoxO9HpCwkQtIm2GjxcbA==/live/c7eds/America24/SA_Live_dash_enc/America24.mpd",
+          "name": "Flow",
+          "mpd": "https://edge-live16-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjY3MzY3Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA3IiwicGF0aCI6Ii9saXZlL2M3ZWRzL0Nyb25pY2FUVi9TQV9MaXZlX2Rhc2hfY2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6ImQwODM3MjAzMDcxNTFkMWIiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzE4MS4xMi4zNi4xNTAiLCJhdWQiOiI3NyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.ebFKl6wOWv0L3TKX89uTTj5MOoaZCnn4XWyIqMqyyetzIRkbcHxOgSQNU8-ct4tFwZoxO9HpCwkQtIm2GjxcbA==/live/c7eds/America24/SA_Live_dash_enc/America24.mpd",
           "keyId": "71133ea8e1941323a21acb5090c5c469",
           "key": "f46178e47581d410008a505eeed759fe"
         }
       ]
     },
-{
+    {
       "id": "ln-+",
       "name": "LN+",
-   "logo": "https://bestleague.pl/img/ln.webp",
+      "logo": "https://bestleague.pl/img/ln.webp",
       "category": "Noticias",
       "show": true,
       "options": [
         {
-            "name": "Flow",
-            "mpd": "https://edge-live16-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjY3MzY3Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA3IiwicGF0aCI6Ii9saXZlL2M3ZWRzL0Nyb25pY2FUVi9TQV9MaXZlX2Rhc2hfY2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6ImQwODM3MjAzMDcxNTFkMWIiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzE4MS4xMi4zNi4xNTAiLCJhdWQiOiI3NyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.ebFKl6wOWv0L3TKX89uTTj5MOoaZCnn4XWyIqMqyyetzIRkbcHxOgSQNU8-ct4tFwZoxO9HpCwkQtIm2GjxcbA==/live/c7eds/La_Nacion/SA_Live_dash_enc/La_Nacion.mpd",
+          "name": "Flow",
+          "mpd": "https://edge-live16-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjY3MzY3Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA3IiwicGF0aCI6Ii9saXZlL2M3ZWRzL0Nyb25pY2FUVi9TQV9MaXZlX2Rhc2hfY2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6ImQwODM3MjAzMDcxNTFkMWIiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzE4MS4xMi4zNi4xNTAiLCJhdWQiOiI3NyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.ebFKl6wOWv0L3TKX89uTTj5MOoaZCnn4XWyIqMqyyetzIRkbcHxOgSQNU8-ct4tFwZoxO9HpCwkQtIm2GjxcbA==/live/c7eds/La_Nacion/SA_Live_dash_enc/La_Nacion.mpd",
           "keyId": "3561945a15a88603aee20ea15c605d6c",
           "key": "7a1676bb6cc6cbb328f41626d8084594"
         }
       ]
     },
-  {
+    {
       "id": "canal-26",
       "name": "Canal 26",
-   "logo": "https://bestleague.pl/img/canal26.webp",
+      "logo": "https://bestleague.pl/img/canal26.webp",
       "category": "Noticias",
       "show": true,
       "options": [
         {
-            "name": "Flow",
-            "mpd": "https://edge-live16-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjY3MzY3Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA3IiwicGF0aCI6Ii9saXZlL2M3ZWRzL0Nyb25pY2FUVi9TQV9MaXZlX2Rhc2hfY2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6ImQwODM3MjAzMDcxNTFkMWIiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzE4MS4xMi4zNi4xNTAiLCJhdWQiOiI3NyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.ebFKl6wOWv0L3TKX89uTTj5MOoaZCnn4XWyIqMqyyetzIRkbcHxOgSQNU8-ct4tFwZoxO9HpCwkQtIm2GjxcbA==/live/c7eds/La_Nacion/SA_Live_dash_enc/La_Nacion.mpd",
+          "name": "Flow",
+          "mpd": "https://edge-live16-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjY3MzY3Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA3IiwicGF0aCI6Ii9saXZlL2M3ZWRzL0Nyb25pY2FUVi9TQV9MaXZlX2Rhc2hfY2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6ImQwODM3MjAzMDcxNTFkMWIiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzE4MS4xMi4zNi4xNTAiLCJhdWQiOiI3NyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.ebFKl6wOWv0L3TKX89uTTj5MOoaZCnn4XWyIqMqyyetzIRkbcHxOgSQNU8-ct4tFwZoxO9HpCwkQtIm2GjxcbA==/live/c7eds/La_Nacion/SA_Live_dash_enc/La_Nacion.mpd",
           "keyId": "3561945a15a88603aee20ea15c605d6c",
           "key": "7a1676bb6cc6cbb328f41626d8084594"
         }
       ]
     },
-      {
+    {
       "id": "rural",
       "name": "Canal Rural",
-     "logo": "https://bestleague.pl/img/rural.webp",
+      "logo": "https://bestleague.pl/img/rural.webp",
       "category": "Noticias",
       "show": true,
       "options": [
         {
-            "name": "Flow",
-            "mpd": "https://edge6-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjY5ODU3Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA2IiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsX1J1cmFsL1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiOTE5NDM4YzE3YzQ5ZWRkMyIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMTUiLCJhdWQiOiIyMTkiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.04quVKGXwgqkrQK5A6iTO7IZ34vo2oM2gwuyjP-NWG_xTVASwZtJ-u3hozWTFUyCRfOCeI7e8mWJQQdUl-6Kfg==/live/c6eds/Canal_Rural/SA_Live_dash_enc/Canal_Rural.mpd",
+          "name": "Flow",
+          "mpd": "https://edge6-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjY5ODU3Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA2IiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsX1J1cmFsL1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiOTE5NDM4YzE3YzQ5ZWRkMyIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMTUiLCJhdWQiOiIyMTkiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.04quVKGXwgqkrQK5A6iTO7IZ34vo2oM2gwuyjP-NWG_xTVASwZtJ-u3hozWTFUyCRfOCeI7e8mWJQQdUl-6Kfg==/live/c6eds/Canal_Rural/SA_Live_dash_enc/Canal_Rural.mpd",
           "keyId": "72308b4673698df3c4143be5410c82d4",
           "key": "35f38c9fb04664572ee6c0a9c53a2388"
         }
       ]
     },
-  
-      {
+    {
       "id": "telemundo",
       "name": "Telemundo Internacional",
-     "logo": "https://bestleague.pl/img/telemundo.png",
+      "logo": "https://bestleague.pl/img/telemundo.png",
       "category": "Noticias",
       "show": true,
       "options": [
         {
-            "name": "Flow",
-            "mpd": "https://edge-live20-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjY5ODQ2Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA4IiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsX1J1cmFsL1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiYmY4Y2Y2OWUzMzk0MzQ5MyIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjMxOCIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.IXYhG0ufGFmr2R1cqmGI1fNLNpX1ShMC9Zht5fkn-i9TDpVTSnu4Fetdx6mDfHtoHNZPvagH_4svxBLTyxRSlw==/live/c7eds/Telemundo_HD/SA_Live_dash_enc/Telemundo_HD.mpd",
+          "name": "Flow",
+          "mpd": "https://edge-live20-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjY5ODQ2Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA4IiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsX1J1cmFsL1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiYmY4Y2Y2OWUzMzk0MzQ5MyIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjMxOCIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.IXYhG0ufGFmr2R1cqmGI1fNLNpX1ShMC9Zht5fkn-i9TDpVTSnu4Fetdx6mDfHtoHNZPvagH_4svxBLTyxRSlw==/live/c7eds/Telemundo_HD/SA_Live_dash_enc/Telemundo_HD.mpd",
           "keyId": "8f1780497a311eb5e38ea03085888c47",
           "key": "0dbdebc8d5336c970ac8c904e9bcd034"
         }
       ]
     },
-   {
+    {
       "id": "las-estrellas",
       "name": "Las Estrellas",
-     "logo": "https://bestleague.pl/img/estrellas.png",
+      "logo": "https://bestleague.pl/img/estrellas.png",
       "category": "Entretenimiento",
       "show": true,
       "options": [
         {
-            "name": "Flow",
-            "mpd": "https://edge-live20-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjY5ODQ2Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA4IiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsX1J1cmFsL1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiYmY4Y2Y2OWUzMzk0MzQ5MyIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjMxOCIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.IXYhG0ufGFmr2R1cqmGI1fNLNpX1ShMC9Zht5fkn-i9TDpVTSnu4Fetdx6mDfHtoHNZPvagH_4svxBLTyxRSlw==/out/v1/Canal_de_las_estrellas/SA_Live_dash_enc/Canal_de_las_estrellas.mpd",
+          "name": "Flow",
+          "mpd": "https://edge-live20-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjY5ODQ2Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA4IiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsX1J1cmFsL1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiYmY4Y2Y2OWUzMzk0MzQ5MyIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjMxOCIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.IXYhG0ufGFmr2R1cqmGI1fNLNpX1ShMC9Zht5fkn-i9TDpVTSnu4Fetdx6mDfHtoHNZPvagH_4svxBLTyxRSlw==/out/v1/Canal_de_las_estrellas/SA_Live_dash_enc/Canal_de_las_estrellas.mpd",
           "keyId": "df2f4235fe7c45c5a661554bc70cda0e",
           "key": "39a738dbd543f5e3659c9dc265232aec"
         }
       ]
     },
-
-      {
+    {
       "id": "cine-canal",
       "name": "Cinecanal",
-     "logo": "https://bestleague.pl/img/cinecanal.webp",
+      "logo": "https://bestleague.pl/img/cinecanal.webp",
       "category": "Entretenimiento",
       "show": true,
       "options": [
         {
-            "name": "Flow",
-            "mpd": "https://edge-live20-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjY5ODQ2Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA4IiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsX1J1cmFsL1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiYmY4Y2Y2OWUzMzk0MzQ5MyIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjMxOCIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.IXYhG0ufGFmr2R1cqmGI1fNLNpX1ShMC9Zht5fkn-i9TDpVTSnu4Fetdx6mDfHtoHNZPvagH_4svxBLTyxRSlw==/live/c3eds/CinecanalHD/SA_Live_dash_enc/CinecanalHD.mpd",
+          "name": "Flow",
+          "mpd": "https://edge-live20-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjY5ODQ2Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA4IiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsX1J1cmFsL1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiYmY4Y2Y2OWUzMzk0MzQ5MyIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjMxOCIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.IXYhG0ufGFmr2R1cqmGI1fNLNpX1ShMC9Zht5fkn-i9TDpVTSnu4Fetdx6mDfHtoHNZPvagH_4svxBLTyxRSlw==/live/c3eds/CinecanalHD/SA_Live_dash_enc/CinecanalHD.mpd",
           "keyId": "98b31a0a125d81ef4c9caf1683f55444",
           "key": "7ec3df0771fe86c9f405765ce9fb5204"
         }
@@ -475,186 +605,184 @@
     {
       "id": "cine-max",
       "name": "Cinemax",
-     "logo": "https://tvlibre.st/en-vivo/cinemax",
+      "logo": "https://tvlibre.st/en-vivo/cinemax",
       "category": "Entretenimiento",
       "show": true,
       "options": [
         {
-            "name": "Flow",
-            "mpd": "https://edge-live20-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjY5ODQ2Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA4IiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsX1J1cmFsL1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiYmY4Y2Y2OWUzMzk0MzQ5MyIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjMxOCIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.IXYhG0ufGFmr2R1cqmGI1fNLNpX1ShMC9Zht5fkn-i9TDpVTSnu4Fetdx6mDfHtoHNZPvagH_4svxBLTyxRSlw==/live/c6eds/Cinemax/SA_Live_dash_enc/Cinemax.mpd",
+          "name": "Flow",
+          "mpd": "https://edge-live20-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjY5ODQ2Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA4IiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsX1J1cmFsL1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiYmY4Y2Y2OWUzMzk0MzQ5MyIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjMxOCIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.IXYhG0ufGFmr2R1cqmGI1fNLNpX1ShMC9Zht5fkn-i9TDpVTSnu4Fetdx6mDfHtoHNZPvagH_4svxBLTyxRSlw==/live/c6eds/Cinemax/SA_Live_dash_enc/Cinemax.mpd",
           "keyId": "fd84db183866916b15366b4852e68da8",
           "key": "1201b1f0ed299a46ddffabb5c8553793"
         }
       ]
     },
-  
-   {
+    {
       "id": "cine-ar",
       "name": "Cine AR",
-    "logo": "https://bestleague.pl/img/cinear.png",
+      "logo": "https://bestleague.pl/img/cinear.png",
       "category": "Entretenimiento",
       "show": true,
       "options": [
         {
-            "name": "Flow",
-            "mpd": "https://edge-live20-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjY5ODQ2Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA4IiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsX1J1cmFsL1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiYmY4Y2Y2OWUzMzk0MzQ5MyIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjMxOCIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.IXYhG0ufGFmr2R1cqmGI1fNLNpX1ShMC9Zht5fkn-i9TDpVTSnu4Fetdx6mDfHtoHNZPvagH_4svxBLTyxRSlw==/live/c6eds/INCAA_Tv/SA_Live_dash_enc/INCAA_Tv.mpd",
+          "name": "Flow",
+          "mpd": "https://edge-live20-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjY5ODQ2Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA4IiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsX1J1cmFsL1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiYmY4Y2Y2OWUzMzk0MzQ5MyIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjMxOCIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.IXYhG0ufGFmr2R1cqmGI1fNLNpX1ShMC9Zht5fkn-i9TDpVTSnu4Fetdx6mDfHtoHNZPvagH_4svxBLTyxRSlw==/live/c6eds/INCAA_Tv/SA_Live_dash_enc/INCAA_Tv.mpd",
           "keyId": "7a11a38b78f2a44380bf3954b169066e",
           "key": "4e84e73a2ddfca8c8f473023033e0649"
         }
       ]
     },
-   {
+    {
       "id": "space",
       "name": "SPACE",
-    "logo": "https://bestleague.pl/img/space.webp",
+      "logo": "https://bestleague.pl/img/space.webp",
       "category": "Entretenimiento",
       "show": true,
       "options": [
         {
-            "name": "Flow",
-            "mpd": "https://edge-live04-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjcxNDU2Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA2IiwicGF0aCI6Ii9saXZlL2M2ZWRzL0lOQ0FBX1R2L1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiN2I5ZTM0MzYzZjVhZTgxYiIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMTUiLCJhdWQiOiIzMTAiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.bKOQIRJw95Lm4zk7GKD9IcyypATBqua3dhRXOlpj5Mx8x7h9Hgw4Quw40cXgOHDZq9IRX5cHus3HvabuR-31dA==/live/c3eds/Space/SA_Live_dash_enc/Space.mpd",
+          "name": "Flow",
+          "mpd": "https://edge-live04-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjcxNDU2Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA2IiwicGF0aCI6Ii9saXZlL2M2ZWRzL0lOQ0FBX1R2L1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiN2I5ZTM0MzYzZjVhZTgxYiIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMTUiLCJhdWQiOiIzMTAiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.bKOQIRJw95Lm4zk7GKD9IcyypATBqua3dhRXOlpj5Mx8x7h9Hgw4Quw40cXgOHDZq9IRX5cHus3HvabuR-31dA==/live/c3eds/Space/SA_Live_dash_enc/Space.mpd",
           "keyId": "32684b675439d127a5ab1e07b2a57242",
           "key": "e169f625df475d6d1c014cca1a52a251"
         }
       ]
     },
-      {
+    {
       "id": "hbo",
       "name": "HBO",
-   "logo": "https://bestleague.pl/img/hbo.webp",
+      "logo": "https://bestleague.pl/img/hbo.webp",
       "category": "Entretenimiento",
       "show": true,
       "options": [
         {
-            "name": "Flow",
-            "mpd": "https://edge-live04-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjcxNDU2Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA2IiwicGF0aCI6Ii9saXZlL2M2ZWRzL0lOQ0FBX1R2L1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiN2I5ZTM0MzYzZjVhZTgxYiIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMTUiLCJhdWQiOiIzMTAiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.bKOQIRJw95Lm4zk7GKD9IcyypATBqua3dhRXOlpj5Mx8x7h9Hgw4Quw40cXgOHDZq9IRX5cHus3HvabuR-31dA==/live/c4eds/HBOHD/SA_Live_dash_enc/HBOHD.mpd",
+          "name": "Flow",
+          "mpd": "https://edge-live04-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjcxNDU2Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA2IiwicGF0aCI6Ii9saXZlL2M2ZWRzL0lOQ0FBX1R2L1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiN2I5ZTM0MzYzZjVhZTgxYiIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMTUiLCJhdWQiOiIzMTAiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.bKOQIRJw95Lm4zk7GKD9IcyypATBqua3dhRXOlpj5Mx8x7h9Hgw4Quw40cXgOHDZq9IRX5cHus3HvabuR-31dA==/live/c4eds/HBOHD/SA_Live_dash_enc/HBOHD.mpd",
           "keyId": "b059cdbfc787a32f57fbcb6e52dbc0a0",
           "key": "50648d7806624eb8d53fb2aecc8b1af1"
         }
       ]
     },
-     {
+    {
       "id": "hbo-2",
       "name": "HBO 2",
-   "logo": "https://bestleague.pl/img/hbo2.webp",
+      "logo": "https://bestleague.pl/img/hbo2.webp",
       "category": "Entretenimiento",
       "show": true,
       "options": [
         {
-            "name": "Flow",
-            "mpd": "https://edge-live04-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjcxNDU2Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA2IiwicGF0aCI6Ii9saXZlL2M2ZWRzL0lOQ0FBX1R2L1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiN2I5ZTM0MzYzZjVhZTgxYiIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMTUiLCJhdWQiOiIzMTAiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.bKOQIRJw95Lm4zk7GKD9IcyypATBqua3dhRXOlpj5Mx8x7h9Hgw4Quw40cXgOHDZq9IRX5cHus3HvabuR-31dA==/live/c6eds/HBO_2/SA_Live_dash_enc/HBO_2.mpd",
+          "name": "Flow",
+          "mpd": "https://edge-live04-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjcxNDU2Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA2IiwicGF0aCI6Ii9saXZlL2M2ZWRzL0lOQ0FBX1R2L1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiN2I5ZTM0MzYzZjVhZTgxYiIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMTUiLCJhdWQiOiIzMTAiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.bKOQIRJw95Lm4zk7GKD9IcyypATBqua3dhRXOlpj5Mx8x7h9Hgw4Quw40cXgOHDZq9IRX5cHus3HvabuR-31dA==/live/c6eds/HBO_2/SA_Live_dash_enc/HBO_2.mpd",
           "keyId": "91bd6f829d06498c21e212acf1c5fa07",
           "key": "148a358284689e40b22074c244c535da"
         }
       ]
     },
-
-      {
+    {
       "id": "hbo-plus",
       "name": "HBO Plus",
-   "logo": "https://bestleague.pl/img/hboplus.webp",
+      "logo": "https://bestleague.pl/img/hboplus.webp",
       "category": "Entretenimiento",
       "show": true,
       "options": [
         {
-            "name": "Flow",
-            "mpd": "https://edge-live04-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjcxNDU2Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA2IiwicGF0aCI6Ii9saXZlL2M2ZWRzL0lOQ0FBX1R2L1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiN2I5ZTM0MzYzZjVhZTgxYiIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMTUiLCJhdWQiOiIzMTAiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.bKOQIRJw95Lm4zk7GKD9IcyypATBqua3dhRXOlpj5Mx8x7h9Hgw4Quw40cXgOHDZq9IRX5cHus3HvabuR-31dA==/live/c6eds/HBO_Plus/SA_Live_dash_enc/HBO_Plus.mpd",
+          "name": "Flow",
+          "mpd": "https://edge-live04-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjcxNDU2Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA2IiwicGF0aCI6Ii9saXZlL2M2ZWRzL0lOQ0FBX1R2L1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiN2I5ZTM0MzYzZjVhZTgxYiIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMTUiLCJhdWQiOiIzMTAiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.bKOQIRJw95Lm4zk7GKD9IcyypATBqua3dhRXOlpj5Mx8x7h9Hgw4Quw40cXgOHDZq9IRX5cHus3HvabuR-31dA==/live/c6eds/HBO_Plus/SA_Live_dash_enc/HBO_Plus.mpd",
           "keyId": "c1c780647a98d46c3e5867cf204d129a",
           "key": "006d44f02be55c28f34b9106d79a82a9"
         }
       ]
     },
-        {
+    {
       "id": "hbo-family",
       "name": "HBO Family",
-   "logo": "https://bestleague.pl/img/HBOFamily.png",
+      "logo": "https://bestleague.pl/img/HBOFamily.png",
       "category": "Entretenimiento",
       "show": true,
       "options": [
         {
-            "name": "Flow",
-            "mpd": "https://edge-live04-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjcxNDU2Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA2IiwicGF0aCI6Ii9saXZlL2M2ZWRzL0lOQ0FBX1R2L1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiN2I5ZTM0MzYzZjVhZTgxYiIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMTUiLCJhdWQiOiIzMTAiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.bKOQIRJw95Lm4zk7GKD9IcyypATBqua3dhRXOlpj5Mx8x7h9Hgw4Quw40cXgOHDZq9IRX5cHus3HvabuR-31dA==/live/c6eds/HBO_Family/SA_Live_dash_enc/HBO_Family.mpd",
+          "name": "Flow",
+          "mpd": "https://edge-live04-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjcxNDU2Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA2IiwicGF0aCI6Ii9saXZlL2M2ZWRzL0lOQ0FBX1R2L1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiN2I5ZTM0MzYzZjVhZTgxYiIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMTUiLCJhdWQiOiIzMTAiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.bKOQIRJw95Lm4zk7GKD9IcyypATBqua3dhRXOlpj5Mx8x7h9Hgw4Quw40cXgOHDZq9IRX5cHus3HvabuR-31dA==/live/c6eds/HBO_Family/SA_Live_dash_enc/HBO_Family.mpd",
           "keyId": "9768f423e5121ded23637f54245506a2",
           "key": "abd28dce83c82d26d5953b416db0e52a"
         }
       ]
     },
-      {
+    {
       "id": "hbo-signature",
       "name": "HBO Signature",
-   "logo": "https://bestleague.pl/img/hbosig.webp",
+      "logo": "https://bestleague.pl/img/hbosig.webp",
       "category": "Entretenimiento",
       "show": true,
       "options": [
         {
-            "name": "Flow",
-            "mpd": "https://edge-live04-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjcxNDU2Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA2IiwicGF0aCI6Ii9saXZlL2M2ZWRzL0lOQ0FBX1R2L1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiN2I5ZTM0MzYzZjVhZTgxYiIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMTUiLCJhdWQiOiIzMTAiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.bKOQIRJw95Lm4zk7GKD9IcyypATBqua3dhRXOlpj5Mx8x7h9Hgw4Quw40cXgOHDZq9IRX5cHus3HvabuR-31dA==/live/c6eds/HBO_Signature/SA_Live_dash_enc/HBO_Signature.mpd",
+          "name": "Flow",
+          "mpd": "https://edge-live04-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjcxNDU2Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA2IiwicGF0aCI6Ii9saXZlL2M2ZWRzL0lOQ0FBX1R2L1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiN2I5ZTM0MzYzZjVhZTgxYiIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMTUiLCJhdWQiOiIzMTAiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.bKOQIRJw95Lm4zk7GKD9IcyypATBqua3dhRXOlpj5Mx8x7h9Hgw4Quw40cXgOHDZq9IRX5cHus3HvabuR-31dA==/live/c6eds/HBO_Signature/SA_Live_dash_enc/HBO_Signature.mpd",
           "keyId": "4918d3bf399a237e8ee065eb3ebf7327",
           "key": "747179296ae370e9b8746a09904b5385"
         }
       ]
     },
-      {
+    {
       "id": "hbo-xtreme",
       "name": "HBO XTREME",
-   "logo": "https://bestleague.pl/img/hboxtreme.webp",
+      "logo": "https://bestleague.pl/img/hboxtreme.webp",
       "category": "Entretenimiento",
       "show": true,
       "options": [
         {
-            "name": "Flow",
-            "mpd": "https://edge-live31-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjcyNTgyIiwic2lwIjoiMjAxLjIxNy4yNDcuMTA2IiwicGF0aCI6Ii9saXZlL2M2ZWRzL0hCT19FeHRyZW1lL1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiM2Q0ZGQ1ZmVmZWJmNDljNyIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMTUiLCJhdWQiOiI3OCIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.17lf1vJrNSTp_zNBPmJg9E_EzaANZuVuFY_KGvFVo_Y_DXEyGK6vIOdkCKZXU2z2vxduTX64zCOymDN-JlFp9A==/live/c6eds/HBO_Extreme/SA_Live_dash_enc/HBO_Extreme.mpd",
+          "name": "Flow",
+          "mpd": "https://edge-live31-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjcyNTgyIiwic2lwIjoiMjAxLjIxNy4yNDcuMTA2IiwicGF0aCI6Ii9saXZlL2M2ZWRzL0hCT19FeHRyZW1lL1NBX0xpdmVfZGFzaF9jZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiM2Q0ZGQ1ZmVmZWJmNDljNyIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMTUiLCJhdWQiOiI3OCIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.17lf1vJrNSTp_zNBPmJg9E_EzaANZuVuFY_KGvFVo_Y_DXEyGK6vIOdkCKZXU2z2vxduTX64zCOymDN-JlFp9A==/live/c6eds/HBO_Extreme/SA_Live_dash_enc/HBO_Extreme.mpd",
           "keyId": "b1c518c4859b1eac1ac409dd7a712155",
           "key": "d9ae29d636e14074da10360765ee4cb5"
         }
       ]
     },
-      {
+    {
       "id": "hbo-mundi",
       "name": "HBO MUNDI",
-   "logo": "https://bestleague.pl/img/hbomundi.webp",
+      "logo": "https://bestleague.pl/img/hbomundi.webp",
       "category": "Entretenimiento",
       "show": true,
       "options": [
         {
-            "name": "Flow",
-            "mpd": "https://edge-live15-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjcyNzMzIiwic2lwIjoiMjAxLjIxNy4yNDcuMTA2IiwicGF0aCI6Ii9saXZlL2M2ZWRzL0hCT19NdW5kaS9TQV9MaXZlX2Rhc2hfY2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjczMjJkMzAyZmM3NjcyM2IiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTE1IiwiYXVkIjoiNTgiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.5Eh3lHT_YUrvas78wmMgs8e6s1fUw4UY-4ji_0Ly5qoLNPsHpEliBz8m0O_rz_yeGNRFonuWMoSJS31JWTnGzA==/live/c6eds/HBO_Mundi/SA_Live_dash_enc/HBO_Mundi.mpd",
+          "name": "Flow",
+          "mpd": "https://edge-live15-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjcyNzMzIiwic2lwIjoiMjAxLjIxNy4yNDcuMTA2IiwicGF0aCI6Ii9saXZlL2M2ZWRzL0hCT19NdW5kaS9TQV9MaXZlX2Rhc2hfY2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjczMjJkMzAyZmM3NjcyM2IiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTE1IiwiYXVkIjoiNTgiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.5Eh3lHT_YUrvas78wmMgs8e6s1fUw4UY-4ji_0Ly5qoLNPsHpEliBz8m0O_rz_yeGNRFonuWMoSJS31JWTnGzA==/live/c6eds/HBO_Mundi/SA_Live_dash_enc/HBO_Mundi.mpd",
           "keyId": "56fc145492109590d82cf8f60c55d4f5",
           "key": "c713241579436e0d5fe2480b6eb7b1fd"
         }
       ]
     },
-     {
+    {
       "id": "hbo-pop",
       "name": "HBO POP",
-   "logo": "https://bestleague.pl/img/hbopop.webp",
+      "logo": "https://bestleague.pl/img/hbopop.webp",
       "category": "Entretenimiento",
       "show": true,
       "options": [
         {
-            "name": "Flow",
-            "mpd": "https://edge-live08-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjcyODY3Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA0IiwicGF0aCI6Ii9saXZlL2M3ZWRzL0hCT19QT1AvU0FfTGl2ZV9kYXNoX2NlbmMvIiwic2Vzc2lvbl9jZG5faWQiOiIwMzg4YzI2YzE4OTQ2MzhkIiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNiIsImF1ZCI6IjMxNiIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.LldU8i2EVerpL_5XflQmz0OxP074p2tIt_z8cXl8ovIasAvMUykdReRy9KbAm6_-_4iLlo9wulUtOViRdCG4lQ==/live/c7eds/HBO_POP/SA_Live_dash_enc/HBO_POP.mpd",
+          "name": "Flow",
+          "mpd": "https://edge-live08-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjcyODY3Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA0IiwicGF0aCI6Ii9saXZlL2M3ZWRzL0hCT19QT1AvU0FfTGl2ZV9kYXNoX2NlbmMvIiwic2Vzc2lvbl9jZG5faWQiOiIwMzg4YzI2YzE4OTQ2MzhkIiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNiIsImF1ZCI6IjMxNiIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.LldU8i2EVerpL_5XflQmz0OxP074p2tIt_z8cXl8ovIasAvMUykdReRy9KbAm6_-_4iLlo9wulUtOViRdCG4lQ==/live/c7eds/HBO_POP/SA_Live_dash_enc/HBO_POP.mpd",
           "keyId": "782be6aa05e2e53f1f0769ac21335975",
           "key": "bc54efe24ebc6127dee264704cdd543b"
         }
       ]
     },
-        {
+    {
       "id": "amc",
       "name": "AMC",
-   "logo": "https://bestleague.pl/img/amc.webp",
+      "logo": "https://bestleague.pl/img/amc.webp",
       "category": "Entretenimiento",
       "show": true,
       "options": [
         {
-            "name": "Flow",
-            "mpd": "https://edge-live21-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjczMDA4Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA4IiwicGF0aCI6Ii9saXZlL2MzZWRzL0FNQy9TQV9MaXZlX2Rhc2hfY2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjA2NWU5NmNlNDQ3ZmQxYmYiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzE4MS4xMi4zNi4xNTAiLCJhdWQiOiIzNTEiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.sbZHENH1tJz0X9ZMDowKLDeX0UeGT3XuvrtCQfj-SJvm5XT5vCigrHidTngzslVtTy2maWIY9zXSDHgh6wP_Ww==/live/c3eds/AMC/SA_Live_dash_enc/AMC.mpd",
+          "name": "Flow",
+          "mpd": "https://edge-live21-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjczMDA4Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA4IiwicGF0aCI6Ii9saXZlL2MzZWRzL0FNQy9TQV9MaXZlX2Rhc2hfY2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjA2NWU5NmNlNDQ3ZmQxYmYiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzE4MS4xMi4zNi4xNTAiLCJhdWQiOiIzNTEiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.sbZHENH1tJz0X9ZMDowKLDeX0UeGT3XuvrtCQfj-SJvm5XT5vCigrHidTngzslVtTy2maWIY9zXSDHgh6wP_Ww==/live/c3eds/AMC/SA_Live_dash_enc/AMC.mpd",
           "keyId": "30ffe7a2776537e8cec7020d783536f9",
           "key": "7b4f323576ac85d8938f5bebc245131c"
         }
       ]
     },
-       {
+    {
       "id": "amc-series",
       "name": "AMC Series",
       "logo": "https://bestleague.pl/img/amc-sr.png",
@@ -662,8 +790,8 @@
       "show": true,
       "options": [
         {
-            "name": "Flow",
-            "mpd": "https://edge-live10-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjczMTM0Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA0IiwicGF0aCI6Ii9saXZlL2M2ZWRzL0FNQ19TZXJpZXMvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6ImEwNGQyNjhmN2JhYmMxNDIiLCJzZXNzaW9uX2lkIjoiNTE0YTE3MDZkNGE3ODEwMTViYjdhOWE2MmY3MGE2YzEtMTc5MzUwMDMzMy0yNjUiLCJjbGllbnRfaWQiOiJmbG93Ojk5OTkwMDAwNjQ2NjIxMi0tZmxvdzo5OTk5MDAwMDY0NjYyMTI6UDpTOXZFZS1RM1RTeWxNMUNrdjdmSUtBIiwiZGV2aWNlX2lkIjoiNTE0YTE3MDZkNGE3ODEwMTViYjdhOWE2MmY3MGE2YzEiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMTYiLCJhdWQiOiIzMTUiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.2q7mXN1MXuQi3tK9WP_vrN4TSxngNGOLYwngsRjpgCqH2mKN9tCDdUK7qDfqsluJIwx6j8hHmtTnd08crIrMbw==/live/c6eds/AMC_Series/SA_Live_dash_enc/AMC_Series.mpd",
+          "name": "Flow",
+          "mpd": "https://edge-live10-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzNjczMTM0Iiwic2lwIjoiMjAxLjIxNy4yNDcuMTA0IiwicGF0aCI6Ii9saXZlL2M2ZWRzL0FNQ19TZXJpZXMvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6ImEwNGQyNjhmN2JhYmMxNDIiLCJzZXNzaW9uX2lkIjoiNTE0YTE3MDZkNGE3ODEwMTViYjdhOWE2MmY3MGE2YzEtMTc5MzUwMDMzMy0yNjUiLCJjbGllbnRfaWQiOiJmbG93Ojk5OTkwMDAwNjQ2NjIxMi0tZmxvdzo5OTk5MDAwMDY0NjYyMTI6UDpTOXZFZS1RM1RTeWxNMUNrdjdmSUtBIiwiZGV2aWNlX2lkIjoiNTE0YTE3MDZkNGE3ODEwMTViYjdhOWE2MmY3MGE2YzEiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMTYiLCJhdWQiOiIzMTUiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.2q7mXN1MXuQi3tK9WP_vrN4TSxngNGOLYwngsRjpgCqH2mKN9tCDdUK7qDfqsluJIwx6j8hHmtTnd08crIrMbw==/live/c6eds/AMC_Series/SA_Live_dash_enc/AMC_Series.mpd",
           "keyId": "30ffe7a2776537e8cec7020d783536f9",
           "key": "7b4f323576ac85d8938f5bebc245131c"
         }
@@ -697,7 +825,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "axn"
     },
     {
       "name": "Sony",
@@ -727,7 +856,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "sony"
     },
     {
       "name": "TNT",
@@ -742,22 +872,23 @@
       "sources": [],
       "options": [
         {
-          "name": "Reproductor 1",
-          "iframe": "http://138.59.227.20:8000/play/a08b/index.m3u8",
+          "name": "Embed HLS",
+          "iframe": "https://tu-dominio.netlify.app/m3u8.html?stream=Vall_TNT_HD",
           "streamType": "hls",
           "headers": null,
           "drmKeyId": null,
           "drmKey": null
         },
         {
-          "name": "Reproductor 2",
-          "iframe": "http://201.217.246.42:44310/Live/e35048d37817ddfa725d9d32ceb8c7f3/local-66.playlist.m3u8",
-          "streamType": "hls",
+          "name": "Embed Ciades",
+          "iframe": "https://tu-dominio.netlify.app/ciades.html?id=TNT",
+          "streamType": "dash",
           "headers": null,
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "tnt"
     },
     {
       "name": "TNT Series",
@@ -779,7 +910,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "tnt-series"
     },
     {
       "name": "TNT Novelas",
@@ -801,7 +933,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "tnt-novelas"
     },
     {
       "name": "Star Channel",
@@ -831,7 +964,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "star-channel"
     },
     {
       "name": "Studio Universal",
@@ -861,7 +995,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "studio-universal"
     },
     {
       "name": "Universal Channel",
@@ -883,7 +1018,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "universal-channel"
     },
     {
       "name": "Film & Arts",
@@ -905,7 +1041,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "film-arts"
     },
     {
       "name": "Paramount",
@@ -927,7 +1064,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "paramount"
     },
     {
       "name": "Warner Channel",
@@ -949,7 +1087,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "warner-channel"
     },
     {
       "name": "Volver",
@@ -979,7 +1118,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "volver"
     },
     {
       "name": "FX",
@@ -1001,7 +1141,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "fx"
     },
     {
       "name": "TCM",
@@ -1023,7 +1164,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "tcm"
     },
     {
       "name": "Bravo",
@@ -1045,7 +1187,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "bravo"
     },
     {
       "name": "A&E",
@@ -1067,7 +1210,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "a-e"
     },
     {
       "name": "Comedy Central",
@@ -1097,7 +1241,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "comedy-central"
     },
     {
       "name": "Lifetime",
@@ -1119,7 +1264,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "lifetime"
     },
     {
       "name": "Multivisión",
@@ -1141,7 +1287,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "multivision"
     },
     {
       "name": "CanalNet",
@@ -1163,7 +1310,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "canalnet"
     },
     {
       "name": "GarageTV",
@@ -1193,7 +1341,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "garagetv"
     },
     {
       "name": "Rapido Y Furiosos: Reto Tokyo",
@@ -1215,7 +1364,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "rapido-y-furiosos-reto-tokyo"
     },
     {
       "name": "Volver Al Futuro 2",
@@ -1237,7 +1387,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "volver-al-futuro-2"
     },
     {
       "name": "El Gourmet",
@@ -1267,7 +1418,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "el-gourmet"
     },
     {
       "name": "E!",
@@ -1297,7 +1449,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "e"
     },
     {
       "name": "TLC",
@@ -1327,7 +1480,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "tlc"
     },
     {
       "name": "Ciudad Magazine",
@@ -1357,7 +1511,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "ciudad-magazine"
     },
     {
       "name": "MTV",
@@ -1387,7 +1542,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "mtv"
     },
     {
       "name": "Quiero Música",
@@ -1417,7 +1573,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "quiero-musica"
     },
     {
       "name": "Stingray Concerts",
@@ -1439,7 +1596,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "stingray-concerts"
     },
     {
       "name": "Metro",
@@ -1461,7 +1619,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "metro"
     },
     {
       "name": "KZO",
@@ -1483,7 +1642,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "kzo"
     },
     {
       "name": "HTV",
@@ -1505,7 +1665,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "htv"
     },
     {
       "name": "CM",
@@ -1527,7 +1688,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "cm"
     },
     {
       "name": "Disney Channel",
@@ -1557,7 +1719,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "disney-channel"
     },
     {
       "name": "Cartoon Network",
@@ -1587,7 +1750,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "cartoon-network"
     },
     {
       "name": "Nickelodeon",
@@ -1617,7 +1781,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "nickelodeon"
     },
     {
       "name": "Paka Paka",
@@ -1647,7 +1812,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "paka-paka"
     },
     {
       "name": "Discovery Kids",
@@ -1677,7 +1843,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "discovery-kids"
     },
     {
       "name": "Disney Jr",
@@ -1699,7 +1866,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "disney-jr"
     },
     {
       "name": "Cartoonito",
@@ -1721,7 +1889,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "cartoonito"
     },
     {
       "name": "Adult Swim",
@@ -1743,7 +1912,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "adult-swim"
     },
     {
       "name": "TECtv",
@@ -1765,7 +1935,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "tectv"
     },
     {
       "name": "Encuentro",
@@ -1795,7 +1966,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "encuentro"
     },
     {
       "name": "History",
@@ -1825,7 +1997,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "history"
     },
     {
       "name": "History 2",
@@ -1847,7 +2020,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "history-2"
     },
     {
       "name": "Discovery ID",
@@ -1869,7 +2043,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "discovery-id"
     },
     {
       "name": "H&H",
@@ -1891,7 +2066,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "h-h"
     },
     {
       "name": "Discovery",
@@ -1921,7 +2097,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "discovery"
     },
     {
       "name": "Discovery Turbo",
@@ -1943,7 +2120,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "discovery-turbo"
     },
     {
       "name": "Animal Planet",
@@ -1973,7 +2151,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "animal-planet"
     },
     {
       "name": "National Geographic",
@@ -1995,9 +2174,10 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "national-geographic"
     },
-      {
+    {
       "name": "Online 24/7",
       "logo": "https://res.cloudinary.com/dl2tftoum/image/upload/v1792894905/czfk56vlxarul4xlnsup.webp",
       "category": "infantiles",
@@ -2017,7 +2197,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "online-24-7"
     },
     {
       "name": "TUDN",
@@ -2039,9 +2220,9 @@
           "drmKeyId": null,
           "drmKey": null
         }
-      ]
+      ],
+      "id": "tudn"
     },
-
     {
       "name": "Claro Sports",
       "logo": "https://play-lh.googleusercontent.com/DOWFo0eUL9CjEmWChmXMAKwtBil_-69zKOFBLJuQIPmc0QjyrkfCVwiB2e5G1iMV92SDFDNSfuGLcX4AB0z-Rg",
@@ -2062,8 +2243,8 @@
           "drmKeyId": null,
           "drmKey": null
         }
-
-      ]
+      ],
+      "id": "claro-sports"
     }
   ]
 }
