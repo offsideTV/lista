@@ -31,6 +31,10 @@
     {
       "name": "Reproductor 2",
       "iframe": "https://offsidetv.netlify.app/player.html?id=ESPN_Premium_HD"
+    },
+    {
+      "name": "Reproductor 3",
+      "iframe": "https://offsidetv.netlify.app/premiumcanales.html?id=ESPNPREMIUM"
     }
   ]
 },
