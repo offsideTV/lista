@@ -2,10 +2,10 @@
   "banners": [
     {
       "show": true,
-      "title": "TyC Sports",
-      "subtitle": "Miralo por TyC Sports",
-      "badge": "QATAR 2022",
-      "image": "https://c.files.bbci.co.uk/948B/production/_127872083_mediaitem127872082.jpg",
+      "title": "ESPN",
+      "subtitle": "Miralo por ESPN",
+      "badge": "Everton Vs. Manchester City",
+      "image": "https://www.lanacion.com.ar/resizer/v2/everton-vs-manchester-city-por-una-nueva-jornada-5X27WPDBKZD27E5TFG6VJPKBV4.jpg?auth=042c9001f91f88f484861c8fd6e0db06750ae32ecb295c5702a92139ef6932ca&width=1200&height=900&quality=70&smart=true",
       "option": 0,
       "button": "Ver ahora",
       "position": "center top"
