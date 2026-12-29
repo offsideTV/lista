@@ -2454,7 +2454,7 @@
       "name": "3489",
       "logo": "https://res.cloudinary.com/dloroyhev/image/upload/v1798519840/cpyiv6vwf7untbkffpxv.webp",
       "category": "Test",
-      "show": true,
+      "show": false,
       "options": [
         {
           "name": "Opción 1",
