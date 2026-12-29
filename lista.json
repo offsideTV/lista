@@ -2448,6 +2448,22 @@
         }
       ],
       "id": "claro-sports"
+    },
+    {
+      "id": "3489",
+      "name": "3489",
+      "logo": "https://res.cloudinary.com/dloroyhev/image/upload/v1798519840/cpyiv6vwf7untbkffpxv.webp",
+      "category": "Test",
+      "show": true,
+      "options": [
+        {
+          "name": "Opción 1",
+          "iframe": "",
+          "mpd": "https://edge-mix02-res.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk4NjkyNTQ4Iiwic2lwIjoiMTkwLjEyMi44OC45MSIsInBhdGgiOiIvY2gvbGl2ZS9jNmVkcy9WZW51cy9TQV9MaXZlX2Rhc2hfY2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6Ijk5M2Q3MjU5YWM3MTA4YzQiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMTA3Iiwic291cmNlcyI6Wzc3LDg4XX0=.ISaca720-YVo5Vfgt0JKTyESbsBBw6QPA5bfjGSRydEBHvwzXG2GIQx3c45dPoXzLThQYeEpkAjqsfd1xxaIKw==/live/c6eds/Venus/SA_Live_dash_enc/Venus.mpd",
+          "keyId": "265097b1ae398c246f5cbef41d3b4743",
+          "key": "1468bf2475eef200460d45eb8c20788f"
+        }
+      ]
     }
   ]
 }
